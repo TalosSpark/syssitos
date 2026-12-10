@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:ΣΥΣΣΙΤΟΣ;;;;
+FN:ΣΥΣΣΙΤΟΣ Γαστρομαγειρείον
+ORG:ΣΥΣΣΙΤΟΣ Γαστρομαγειρείον
+TEL;TYPE=WORK,VOICE:+302130400696
+EMAIL;TYPE=INTERNET:syssitos@gmail.com
+ADR;TYPE=WORK:;;Λάμπρου Κατσώνη 63;Μοσχάτο;;18344;Ελλάδα
+URL:https://talosspark.github.io/syssitos/
+item1.URL:https://www.instagram.com/syssitos/
+item1.X-ABLabel:Instagram
+item2.URL:https://www.tiktok.com/@syssitos.gastromageireio
+item2.X-ABLabel:TikTok
+END:VCARD
